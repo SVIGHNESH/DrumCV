@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Downloaded model (re-downloaded on first run)
+hand_landmarker.task
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
